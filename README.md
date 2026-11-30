@@ -1,5 +1,7 @@
 > [!IMPORTANT]
-> **Temporary mirror.** The original repository by [zoicware](https://github.com/zoicware/RemoveWindowsAI) is currently unavailable, so this fork is hosting the script in the meantime. The script is his work and I've only changed the download URLs to point at this fork.
+> **This is the official temporary mirror.** The original repository by [zoicware](https://github.com/zoicware/RemoveWindowsAI) is currently unavailable, so this fork is serving as the temporary home for the project while it's down. I'm working directly with the author, and updates to the script are being developed with him and pushed here in the meantime.
+>
+> All credit for the script goes to zoicware.
 
 # Remove Windows Ai
 ## Why?
