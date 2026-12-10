@@ -1,3 +1,6 @@
+>[!Important]
+>The original repository by [zoicware](https://github.com/zoicware/RemoveWindowsAI) is now back online. Please make sure to run the script from his repository to get all the latest updates and to support his work.
+
 # Remove Windows Ai
 ## Why?
 In Windows 11 22H2 Microsoft began adding AI features like Copilot and Recall. Since then, additional AI driven components have been added, many of which have never been publicly documented. This script aims to remove ALL of these features to improve user experience, privacy and security. 
